@@ -1,0 +1,15 @@
+--RETS_BOUNDARY
+Content-Type: image/jpeg
+Content-ID: 12345
+Object-ID: 1
+Content-Description: Photo 1
+
+FAKEJPEGDATA
+--RETS_BOUNDARY
+Content-Type: image/jpeg
+Content-ID: 12345
+Object-ID: 2
+Content-Description: Photo 2
+
+MOREFAKEJPEG
+--RETS_BOUNDARY--

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RETS ReplyCode="0" ReplyText="Operation successful">
+  <RETS-RESPONSE>
+Broker=Test MLS
+GetMetadata=/metadata
+Search=/search
+GetObject=/object
+Logout=/logout
+  </RETS-RESPONSE>
+</RETS>

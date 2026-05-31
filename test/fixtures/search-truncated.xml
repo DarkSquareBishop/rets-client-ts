@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RETS ReplyCode="0" ReplyText="Operation successful">
+  <DELIMITER value="09"/>
+  <COLUMNS>	ListingKey	ListPrice	</COLUMNS>
+  <DATA>	12345	500000	</DATA>

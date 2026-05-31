@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RETS ReplyCode="0" ReplyText="Operation successful">
+  <DELIMITER value="09"/>
+  <COLUMNS>	LSTNGSYSID	IMAGEURL	IMAGESEQ	</COLUMNS>
+  <DATA>	5416647	/listings/5416647/1.jpg	1	</DATA>
+  <DATA>	5416647	/listings/5416647/2.jpg	2	</DATA>
+  <COUNT Records="2"/>
+</RETS>

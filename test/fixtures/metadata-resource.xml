@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RETS ReplyCode="0" ReplyText="Operation successful">
+  <METADATA-RESOURCE Version="1.0" Date="2026-05-31">
+    <DELIMITER value="09"/>
+    <COLUMNS>	ResourceID	StandardName	VisibleName	</COLUMNS>
+    <DATA>	Property	Property	Property	</DATA>
+    <DATA>	Media	Media	Media	</DATA>
+  </METADATA-RESOURCE>
+</RETS>

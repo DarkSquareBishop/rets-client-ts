@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RETS ReplyCode="0" ReplyText="Operation successful">
+  <DELIMITER value="09"/>
+  <COLUMNS>	ListingKey	ListPrice	Status	</COLUMNS>
+  <DATA>	12345	500000	Active	</DATA>
+  <DATA>	67890	750000	Pending	</DATA>
+  <COUNT Records="2"/>
+</RETS>
