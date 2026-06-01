@@ -37,12 +37,9 @@ describe("config", () => {
     expect(firstLogin).toBe(
       `Digest ${createHash("md5")
         .update(
-          [
-            createHash("md5").update("test-agent:secret").digest("hex"),
-            "",
-            "",
-            "RETS/1.8",
-          ].join(":"),
+          [createHash("md5").update("test-agent:secret").digest("hex"), "", "", "RETS/1.8"].join(
+            ":",
+          ),
         )
         .digest("hex")}`,
     );

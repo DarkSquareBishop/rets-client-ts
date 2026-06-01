@@ -37,7 +37,7 @@ export function applyDefaults(config: ClientConfig): ResolvedClientConfig {
     loginUrl: config.loginUrl,
     username: config.username,
     password: config.password,
-    userAgent: config.userAgent ?? "rets-client-ts/0.1.0",
+    userAgent: config.userAgent ?? "@darksquarebishop/rets-client-ts/0.1.0",
     userAgentPassword: config.userAgentPassword,
     version: config.version ?? "RETS/1.7.2",
     method: config.method ?? "GET",
