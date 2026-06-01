@@ -3,3 +3,7 @@ dist/
 *.log
 .DS_Store
 coverage/
+
+# local credentials + smoke scripts (not committed)
+.env
+tmp

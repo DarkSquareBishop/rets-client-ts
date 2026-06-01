@@ -1,5 +1,6 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
+import { createHash } from "node:crypto";
 import { describe, expect, it } from "vitest";
 import { computeUaAuth, deriveCredentialKey } from "../src/config.js";
 import { getReplyTag, isSuccessReplyCode } from "../src/parse/replyCodes.js";
@@ -19,15 +20,32 @@ describe("config", () => {
     ).toBe("user:https://example.com/login");
   });
 
-  it("computes RETS-UA-Authorization digest", () => {
+  it("computes RETS-UA-Authorization digest (rets-client compatible)", () => {
     const header = computeUaAuth({
       userAgent: "test-agent",
       userAgentPassword: "secret",
       sessionId: "session-123",
-      requestId: "req-456",
       version: "RETS/1.8",
     });
     expect(header).toMatch(/^Digest [a-f0-9]{32}$/);
+    // empty session on first login: a1::RETS/1.8
+    const firstLogin = computeUaAuth({
+      userAgent: "test-agent",
+      userAgentPassword: "secret",
+      version: "RETS/1.8",
+    });
+    expect(firstLogin).toBe(
+      `Digest ${createHash("md5")
+        .update(
+          [
+            createHash("md5").update("test-agent:secret").digest("hex"),
+            "",
+            "",
+            "RETS/1.8",
+          ].join(":"),
+        )
+        .digest("hex")}`,
+    );
   });
 });
 

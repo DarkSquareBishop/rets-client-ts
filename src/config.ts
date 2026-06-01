@@ -55,16 +55,15 @@ export function computeUaAuth(options: {
   userAgent: string;
   userAgentPassword: string;
   sessionId?: string;
-  requestId?: string;
   version: string;
 }): string {
   const a1 = createHash("md5")
     .update(`${options.userAgent}:${options.userAgentPassword}`)
     .digest("hex");
-  const requestId = options.requestId ?? "";
   const sessionId = options.sessionId ?? "";
+  // Matches zacronos/rets-client: md5([a1, "", sessionId, version].join(":"))
   const digest = createHash("md5")
-    .update(`${a1}:${""}:${requestId}:${sessionId}:${options.version}`)
+    .update([a1, "", sessionId, options.version].join(":"))
     .digest("hex");
   return `Digest ${digest}`;
 }

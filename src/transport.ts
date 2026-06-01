@@ -134,7 +134,6 @@ export function createTransport(config: ResolvedClientConfig): TransportContext 
               userAgent: config.userAgent,
               userAgentPassword: config.userAgentPassword,
               sessionId,
-              requestId,
               version: config.version,
             });
           }
